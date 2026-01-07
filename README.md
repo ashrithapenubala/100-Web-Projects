@@ -2,6 +2,8 @@
 
 Welcome to my repository containing 100+ mini web projects built with HTML, CSS, and JavaScript! Each project is unique and showcases different aspects of web development.
 
+
+
 ---
 
 ## Project List
